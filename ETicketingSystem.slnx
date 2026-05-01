@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ETicketingSystem.API/ETicketingSystem.API.csproj" />
+  <Project Path="ETicketingSystem.Domain/ETicketingSystem.Domain.csproj" />
+  <Project Path="ETicketingSystem.Repository/ETicketingSystem.Repository.csproj" />
+  <Project Path="ETicketingSystem.Services/ETicketingSystem.Service.csproj" />
+  <Project Path="ETicketingSystem.Shared/ETicketingSystem.Shared.csproj" />
+</Solution>
